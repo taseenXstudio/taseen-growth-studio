@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Taseen Yeasir Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+}
+
+header{
+padding:60px;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#9333ea);
+}
+
+h1{font-size:40px;margin:0;}
+p{color:#ddd;}
+
+section{
+padding:50px;
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:10px 0;
+border-radius:10px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-top:10px;
+}
+footer{
+text-align:center;
+padding:20px;
+background:#111827;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Taseen Yeasir</h1>
+<p>Digital Marketing Expert | Social Media Manager | Ads Specialist</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<div class="card">
+I am a professional digital marketer skilled in social media management, Facebook ads, lead generation, Canva design, and email marketing.
+</div>
+</section>
+
+<section>
+<h2>Services</h2>
+
+<div class="card">📌 Shopify Expert</div>
+<div class="card">📌 Social Media Management</div>
+<div class="card">📌 Facebook Ads Campaign</div>
+<div class="card">📌 Lead Generation</div>
+<div class="card">📌 Canva Design</div>
+<div class="card">📌 Email Marketing</div>
+<div class="card">📌 Copywriting</div>
+<div class="card">📌 Data-entry
+</section>
+
+<section>
+<h2>My Work</h2>
+<div class="card">Sample Project 1</div>
+<div class="card">Sample Project 2</div>
+<div class="card">Sample Project 3</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="card">
+Email: taseenyeasir401@gmail.com <br><br>
+<a class="btn" href="#">Hire Me</a>
+</div>
+</section>
+
+<footer>
+© 2026 Taseen Yeasir | All Rights Reserved
+</footer>
+
+</body>
+</html>
